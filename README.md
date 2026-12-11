@@ -1,8 +1,7 @@
-﻿# ConvertUI — unity-image-to-ui Skill
+﻿# ConvertUI — Antigravity Skills Suite
 
-Autonomous Antigravity skill for converting reference UI mockups/screenshots (or AI-generated concepts) into clean, 1:1 layered, interactive Unity uGUI Prefabs via unityMCP.
+Production-ready Antigravity skills for AI game art/UI generation and autonomous 1:1 Unity uGUI assembly.
 
-## Included
-- .agents/skills/unity-image-to-ui/SKILL.md — Full autonomous pipeline (Stage 0.0 Pre-Flight Intake, Gate 1A/1B/1C Anti-Baked-BG & Isolated 3-BG Audit, Gate 2 Unity Hygiene, Gate 3 UI-Zone-Only + EdgeRecall Pixel-Lock Loop)
-- .agents/skills/unity-image-to-ui/scripts/ — polish_sprites.py, udit_sprites.py, udit_unity_render.py
-- .agents/skills/unity-image-to-ui/references/ — AI UI generation, multi-screen architecture, uGUI checklist, UIFX recipes
+## Included Skills
+1. **.agents/skills/unity-image-to-ui/** — Convert reference UI mockups/screenshots into clean, 1:1 layered, interactive Unity uGUI Prefabs via unityMCP (Stage 0.0 Pre-Flight Intake, Gate 1A/1B/1C Anti-Baked-BG & Isolated 3-BG Audit, Gate 2 Unity Hygiene, Gate 3 UI-Zone-Only + EdgeRecall Pixel-Lock Loop).
+2. **.agents/skills/ai-image-gen/** — Studio-grade AI image generation skill with Mandatory Pre-Flight Intake (reference check, creative brief, aspect ratio, HD / Full HD / 2K / 4K exact pixel resolution, style & separation constraints), structured 6-layer prompt templates, exact-resolution post-processing, and autonomous visual QA.
